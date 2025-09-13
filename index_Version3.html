@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Arcane Ascension: Magic Demo</title>
+  <style>
+    body { font-family: Arial, background: #23223a; color: #eee; text-align: center; }
+    .container { margin: 40px auto; width: 400px; background: #333; padding: 20px; border-radius: 8px; }
+    button { padding: 10px 20px; margin: 10px; font-size: 16px; background: #444; color: #eee; border: none; border-radius: 5px; cursor: pointer; }
+    button:disabled { background: #222; color: #888; }
+    .section { margin: 24px 0 8px 0; font-weight: bold; font-size: 1.1em; }
+    .upgrade, .spell { background: #444; margin: 10px 0; padding: 10px; border-radius: 6px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Arcane Ascension: Magic Demo</h1>
+    <div><b>Rank:</b> <span id="rank">Novice</span></div>
+    <div><b>Mana:</b> <span id="mana">0</span></div>
+    <div><b>Runes:</b> <span id="runes">0</span></div>
+    <div class="section">Actions</div>
+    <button id="meditateBtn" onclick="meditate()">Meditate (+1 Mana)</button>
+    <button id="writeRuneBtn" onclick="writeRune()" class="hidden">Mana Writing (-10 Mana, +1 Rune)</button>
+    <div id="spellStudySection" class="hidden">
+      <div class="section">Spell Study</div>
+      <div id="spells"></div>
+    </div>
+    <div id="upgradesSection" class="hidden">
+      <div class="section">Upgrades</div>
+      <div id="upgrades"></div>
+    </div>
+    <div style="margin-top:20px;font-size:0.9em;color:#bbb;">Progress by meditating, writing runes, and learning spells to ascend ranks!</div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
